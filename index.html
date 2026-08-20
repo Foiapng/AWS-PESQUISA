@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pesquisa sobre serviços AWS</title>
+</head>
+<body>
+    <div class="container">
+        <h1>☁️ AWS — Visão geral de serviços</h1>
+        <p class="subtitle">Pesquisa curta sobre cinco serviços da Amazon Web Services</p>
+
+        <div class="cards">
+
+            <!-- AWS Ground Station -->
+            <div class="card ground-station">
+                <h2>🛰️ AWS Ground Station</h2>
+                <p><strong>O que é:</strong> Um serviço totalmente gerenciado que fornece comunicação via satélite segura, rápida e previsível por meio de uma infraestrutura global de antenas terrestres.</p>
+                <h3>Como funciona</h3>
+                <p>Você reserva um horário (<em>contato</em>) em uma antena em um local específico. Para isso, seu satélite precisa estar integrado ao local, ter uma <strong>efeméride</strong> válida (para rastreamento preciso) e um <strong>perfil de missão</strong> que define como os dados serão enviados/recebidos.</p>
+                <ul>
+                    <li>Comunicação com satélites em órbita baixa (LEO) e média (MEO)</li>
+                    <li>Agendamento sob demanda ou com reserva</li>
+                    <li>Conectado diretamente aos data centers da AWS por rede privada</li>
+                </ul>
+                <div class="source">Fonte: <a href="https://aws.amazon.com/ground-station/" target="_blank">AWS Ground Station</a></div>
+            </div>
+
+            <!-- AWS Directory Service -->
+            <div class="card directory-service">
+                <h2>📂 AWS Directory Service</h2>
+                <p><strong>O que é:</strong> Uma solução nativa da nuvem para simplificar a integração de cargas de trabalho dependentes do Microsoft Active Directory (AD) com a AWS.</p>
+                <h3>Como funciona</h3>
+                <p>Permite criar, estender ou conectar um AD à nuvem em poucos cliques. Oferece um <strong>Active Directory totalmente gerenciado</strong> (AWS Managed Microsoft AD), além de opções como AD Connector e Simple AD.</p>
+                <ul>
+                    <li>Integração com Amazon RDS, FSx, EC2 e outros serviços AWS</li>
+                    <li>Usuários acessam recursos da AWS com suas credenciais AD existentes</li>
+                    <li>Criptografia de ponta a ponta e conformidade com SOC, PCI, HIPAA e FedRAMP</li>
+                </ul>
+                <div class="source">Fonte: <a href="https://aws.amazon.com/pt/directoryservice/" target="_blank">AWS Directory Service</a></div>
+            </div>
+
+            <!-- AWS KMS -->
+            <div class="card kms">
+                <h2>🔐 AWS KMS</h2>
+                <p><strong>O que é:</strong> AWS Key Management Service — um serviço gerenciado que facilita a criação e o controle das chaves usadas para criptografar e assinar dados.</p>
+                <h3>Como funciona</h3>
+                <p>Você cria <strong>chaves gerenciadas pelo cliente</strong> no KMS e define políticas de acesso via IAM. O KMS armazena e gerencia essas chaves com segurança, podendo ser usado para criptografar dados em workloads AWS, assinar digitalmente e integrar com o AWS Encryption SDK.</p>
+                <ul>
+                    <li>Chaves de criptografia centralizadas e auditáveis</li>
+                    <li>Integração nativa com dezenas de serviços AWS (S3, RDS, EBS, etc.)</li>
+                    <li>Suporte a assinatura digital e verificação de dados</li>
+                </ul>
+                <div class="source">Fonte: <a href="https://aws.amazon.com/kms/" target="_blank">AWS Key Management Service</a></div>
+            </div>
+
+            <!-- AWS Secrets Manager -->
+            <div class="card secrets-manager">
+                <h2>🤫 AWS Secrets Manager</h2>
+                <p><strong>O que é:</strong> Um serviço que ajuda a gerenciar, rotacionar e recuperar com segurança credenciais de banco de dados, chaves de API e outros segredos ao longo de todo o ciclo de vida.</p>
+                <h3>Como funciona</h3>
+                <p>Você armazena segredos de forma centralizada e define permissões via IAM. O Secrets Manager pode <strong>rotacionar segredos automaticamente</strong> (sob demanda ou agendado) sem reimplantar ou interromper aplicações ativas.</p>
+                <ul>
+                    <li>Criptografia segura e auditoria centralizada</li>
+                    <li>Replicação de segredos para recuperação de desastres</li>
+                    <li>Integração com serviços de registro, monitoramento e notificação da AWS</li>
+                </ul>
+                <div class="source">Fonte: <a href="https://aws.amazon.com/pt/secrets-manager/" target="_blank">AWS Secrets Manager</a></div>
+            </div>
+
+            <!-- AWS Security Hub -->
+            <div class="card security-hub">
+                <h2>🛡️ AWS Security Hub</h2>
+                <p><strong>O que é:</strong> Uma plataforma unificada de segurança na nuvem que prioriza problemas críticos de segurança e ajuda a responder em grande escala.</p>
+                <h3>Como funciona</h3>
+                <p>O Security Hub <strong>agrega, correlaciona e enriquece</strong> descobertas de segurança de vários serviços AWS (como GuardDuty, Inspector, Macie) e de soluções de parceiros, transformando sinais em insights acionáveis.</p>
+                <ul>
+                    <li>Visibilidade centralizada em toda a empresa</li>
+                    <li>Análises de risco quase em tempo real</li>
+                    <li>Fluxos de trabalho automatizados e integração com sistemas de tíquetes</li>
+                </ul>
+                <div class="source">Fonte: <a href="https://aws.amazon.com/pt/security-hub/" target="_blank">AWS Security Hub</a></div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Pesquisa rápida sobre serviços AWS — Maio de 2026
+        </div>
+    </div>
+</body>
+</html>

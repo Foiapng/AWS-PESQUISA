@@ -1,0 +1,155 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: #f4f7fa;
+color: #1e2a3a;
+padding: 2rem 1rem;
+line-height: 1.6;
+}
+
+.container {
+max-width: 1100px;
+margin: 0 auto;
+}
+
+h1 {
+font-size: 2.2rem;
+text-align: center;
+margin-bottom: 0.5rem;
+color: #0d1b2a;
+}
+
+.subtitle {
+text-align: center;
+font-size: 1.1rem;
+color: #3e5a76;
+margin-bottom: 2.5rem;
+border-bottom: 2px solid #d0ddee;
+padding-bottom: 1rem;
+}
+
+.cards {
+display: grid;
+grid-template-columns: 1fr;
+gap: 1.8rem;
+}
+
+@media (min-width: 768px) {
+.cards {
+    grid-template-columns: 1fr 1fr;
+}
+}
+
+.card {
+background: #ffffff;
+border-radius: 16px;
+padding: 1.8rem 1.8rem 2rem;
+box-shadow: 0 6px 18px rgba(0, 20, 40, 0.08);
+border-left: 6px solid #ff9900;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 28px rgba(0, 20, 40, 0.12);
+}
+
+.card h2 {
+font-size: 1.5rem;
+font-weight: 600;
+color: #0d1b2a;
+margin-bottom: 0.3rem;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+
+.card .badge {
+font-size: 0.7rem;
+font-weight: 400;
+background: #e9edf4;
+color: #2c3e50;
+padding: 0.2rem 0.8rem;
+border-radius: 20px;
+margin-left: 0.5rem;
+}
+
+.card h3 {
+font-size: 0.9rem;
+font-weight: 600;
+color: #ff9900;
+text-transform: uppercase;
+letter-spacing: 0.5px;
+margin: 1rem 0 0.3rem;
+}
+
+.card p {
+color: #2c3e50;
+margin-bottom: 0.8rem;
+}
+
+.card ul {
+list-style: none;
+padding: 0;
+margin: 0.5rem 0 0;
+}
+
+.card ul li {
+padding: 0.3rem 0 0.3rem 1.4rem;
+position: relative;
+color: #2c3e50;
+font-size: 0.95rem;
+}
+
+.card ul li::before {
+content: "▹";
+position: absolute;
+left: 0;
+color: #ff9900;
+font-weight: bold;
+}
+
+.card .source {
+font-size: 0.75rem;
+color: #6f8aa8;
+margin-top: 1rem;
+border-top: 1px solid #e9edf4;
+padding-top: 0.8rem;
+}
+
+.card .source a {
+color: #0066b3;
+text-decoration: none;
+}
+
+.card .source a:hover {
+text-decoration: underline;
+}
+
+.footer {
+text-align: center;
+margin-top: 2.8rem;
+font-size: 0.9rem;
+color: #6f8aa8;
+}
+
+.ground-station {
+border-left-color: #7b4b9a;
+}
+.directory-service {
+border-left-color: #2e8b57;
+}
+.kms {
+border-left-color: #d97706;
+}
+.secrets-manager {
+border-left-color: #b91c1c;
+}
+.security-hub {
+border-left-color: #2563eb;
+}
